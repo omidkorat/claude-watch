@@ -1,6 +1,9 @@
 # Claude Watch
 
-Claude Watch is a lightweight, interactive macOS and Windows terminal monitor for Claude processes, VPN connectivity, and safe time-zone switching.
+> [!CAUTION]
+> **Deprecated and no longer maintained.** This method is no longer effective and does **not** prevent Claude account restrictions, suspensions, or bans. VPN, time-zone, and local process checks cannot hide activity from Anthropic or guarantee that an account will remain available. No further updates, fixes, or support are planned. Follow Anthropic's current terms and policies; use this repository only as an archived, experimental local utility and at your own risk.
+
+Claude Watch was a lightweight, interactive macOS and Windows terminal monitor for Claude processes, VPN connectivity, and time-zone switching.
 
 ## Features
 
